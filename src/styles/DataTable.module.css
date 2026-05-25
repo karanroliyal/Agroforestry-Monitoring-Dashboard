@@ -1,0 +1,120 @@
+.tableWrapper {
+  width: 100%;
+  overflow-x: auto;
+  background: var(--bg-card);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-color);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.th {
+  padding: 1rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  border-bottom: 1px solid var(--border-color);
+  background-color: var(--bg-color);
+  cursor: pointer;
+  user-select: none;
+  transition: background-color var(--transition-speed), color var(--transition-speed);
+}
+
+.th:hover {
+  background-color: var(--border-color);
+  color: var(--text-primary);
+}
+
+.activeSort {
+  color: var(--primary-color);
+}
+
+.thContent {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.justifyEnd {
+  justify-content: flex-end;
+}
+
+.sortIcon {
+  opacity: 0.5;
+  transition: opacity var(--transition-speed);
+}
+
+.th:hover .sortIcon, .activeSort .sortIcon {
+  opacity: 1;
+}
+
+.tr {
+  border-bottom: 1px solid var(--border-color);
+  transition: background-color var(--transition-speed);
+}
+
+.tr:last-child {
+  border-bottom: none;
+}
+
+.tr:hover {
+  background-color: var(--bg-color);
+}
+
+.td {
+  padding: 1rem;
+  font-size: 0.875rem;
+  color: var(--text-primary);
+  vertical-align: middle;
+}
+
+.textRight {
+  text-align: right;
+}
+
+.fontMedium {
+  font-weight: 500;
+}
+
+.districtBadge {
+  background-color: var(--bg-color);
+  border: 1px solid var(--border-color);
+  padding: 0.25rem 0.5rem;
+  border-radius: var(--radius-md);
+  font-weight: 500;
+}
+
+.speciesName {
+  font-weight: 500;
+}
+
+.healthBadge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.healthGood {
+  background-color: rgba(16, 185, 129, 0.1);
+  color: var(--success-color);
+}
+
+.healthFair {
+  background-color: rgba(245, 158, 11, 0.1);
+  color: var(--warning-color);
+}
+
+.healthPoor {
+  background-color: rgba(239, 68, 68, 0.1);
+  color: var(--danger-color);
+}
